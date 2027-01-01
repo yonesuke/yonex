@@ -62,6 +62,6 @@ class Transpose(Function):
     
     def backward(self, gy):
         gx = transpose(gy)
-        return gy
+        return gx
 def transpose(x: Variable) -> Variable:
     return Transpose()(x)
